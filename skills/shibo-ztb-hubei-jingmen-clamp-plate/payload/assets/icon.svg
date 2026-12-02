@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 折角标书页底座 -->
+  <rect x="48" y="48" width="928" height="928" rx="70" fill="#1f2d3d"/>
+  <polygon points="864,48 976,48 976,160" fill="#2b3e52"/>
+  <line x1="864" y1="48" x2="976" y2="160" stroke="#ffffff" stroke-width="3"/>
+  <!-- ① 鱼尾螺栓杆（金色，竖向穿过夹板） -->
+  <rect x="246" y="505" width="32" height="300" fill="#d4a017"/>
+  <rect x="746" y="505" width="32" height="300" fill="#d4a017"/>
+  <!-- ② 钢轨接头夹板（鱼尾板） -->
+  <rect x="190" y="575" width="644" height="130" rx="18" fill="#f4f6f8"/>
+  <!-- ③ 夹板螺栓孔（金色） -->
+  <circle cx="262" cy="640" r="26" fill="#d4a017"/>
+  <circle cx="386" cy="640" r="26" fill="#d4a017"/>
+  <circle cx="638" cy="640" r="26" fill="#d4a017"/>
+  <circle cx="762" cy="640" r="26" fill="#d4a017"/>
+  <!-- ④ 鱼尾螺栓六角头（上）与螺母（下） -->
+  <polygon points="262,454 301.8,477 301.8,523 262,546 222.2,523 222.2,477" fill="#d4a017"/>
+  <polygon points="762,454 801.8,477 801.8,523 762,546 722.2,523 722.2,477" fill="#d4a017"/>
+  <polygon points="262,744 301.8,767 301.8,813 262,836 222.2,813 222.2,767" fill="#d4a017"/>
+  <polygon points="762,744 801.8,767 801.8,813 762,836 722.2,813 722.2,767" fill="#d4a017"/>
+  <!-- 金色地平线 -->
+  <rect x="64" y="876" width="896" height="20" rx="10" fill="#d4a017"/>
+</svg>
